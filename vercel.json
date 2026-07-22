@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/brightstar/demo",
+      "destination": "https://brightstar-demo.vercel.app/brightstar/demo"
+    },
+    {
+      "source": "/brightstar/demo/",
+      "destination": "https://brightstar-demo.vercel.app/brightstar/demo/"
+    },
+    {
+      "source": "/brightstar/demo/:path*",
+      "destination": "https://brightstar-demo.vercel.app/brightstar/demo/:path*"
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 import ElevenLabsWidget from './components/ElevenLabsWidget'
+import ControlTowerButton from './components/ControlTowerButton'
 
 export default function App() {
   return (
@@ -17,6 +18,7 @@ export default function App() {
         allow="autoplay"
       />
       <ElevenLabsWidget />
+      <ControlTowerButton />
     </div>
   )
 }
